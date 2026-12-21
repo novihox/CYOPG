@@ -1,9 +1,6 @@
 # CYOPG
 Multi-Layer Encrypted File Vault
 
-
-# CYOPG — Multi-Layer Encrypted File Vault
-
 A local file vault built in Rust using AES-256-GCM / XChaCha20-Poly1305 and Shamir Secret Sharing (k-of-n).
 
 > **Status: prototype; not yet production-ready.** Encryption and the local recovery flow work. The Cloud, Timelock, and Dead-Man Escrow adapters are local simulations; do not use this release as a sole backup or a real timelock/escrow service. Keep an original copy and an independent backup of important files.
