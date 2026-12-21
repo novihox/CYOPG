@@ -1,5 +1,4 @@
-# CYOPG
-Multi-Layer Encrypted File Vault
+# CYOPG Multi-Layer Encrypted File Vault
 
 A local file vault built in Rust using AES-256-GCM / XChaCha20-Poly1305 and Shamir Secret Sharing (k-of-n).
 
