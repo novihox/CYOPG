@@ -1,0 +1,35 @@
+[package]
+name = "cyopg"
+version = "0.1.0"
+edition = "2021"
+description = "AEAD + Shamir Secret Sharing (k-of-n) tabanli cok katmanli dosya kasasi (Cihaz, USB, Bulut, Timelock, Dead-Man Escrow)"
+authors = ["CYOPG"]
+
+[dependencies]
+aes-gcm = "0.10"
+chacha20poly1305 = "0.10"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive"] }
+eframe = { version = "0.29", default-features = false, features = ["default_fonts", "glow"] }
+hex = "0.4"
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+rand = "0.8"
+rfd = "0.15"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+thiserror = "2.0"
+zeroize = { version = "1.8", features = ["derive"] }
+
+[dev-dependencies]
+tempfile = "3.14"
+
+[[bin]]
+name = "cyopg"
+path = "src/main.rs"
+
+[[bin]]
+name = "cyopg-client"
+path = "src/bin/cyopg_client.rs"
+
